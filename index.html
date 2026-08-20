@@ -1505,15 +1505,20 @@
             mobileToggle.textContent = mobileMenu.classList.contains('open') ? '✕' : '☰';
         });
         // ===== DOWNLOAD RESUME =====
-        function downloadResume() {
-            // Create a temporary link element
-            const link = document.createElement('a');
-            link.href = 'R.KABILESH_Profile.pdf'; // Make sure the filename matches exactly
-            link.download = 'R.KABILESH_Profile.pdf'; // This forces the download
-            document.body.appendChild(link);
-            link.click();
-            document.body.removeChild(link);
-        }
+        // function downloadResume() {
+        //     // Create a temporary link element
+        //     const link = document.createElement('a');
+        //     link.href = 'R.KABILESH_Profile.pdf'; // Make sure the filename matches exactly
+        //     link.download = 'c:\Users\KABILESH R\OneDrive\Desktop\R.KABILESH_Profile.pdf'; // This forces the download
+        //     document.body.appendChild(link);
+        //     link.click();
+        //     document.body.removeChild(link);
+        // }
+       
+function downloadResume() {
+    // Open the Google Drive folder where the resume is stored
+    window.open('https://drive.google.com/drive/folders/1-iiklNJwyxgs5O2sURMtiWpMOG_cAVWO', '_blank');
+}
 
         // ===== NAVIGATION LINKS - ACTIVE STATE =====
         const navLinks = document.querySelectorAll('.nav-links a, .mobile-menu a');
